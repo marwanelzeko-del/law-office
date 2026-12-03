@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="مكتب الأستاذ محمود فوزي للمحاماة والاستشارات القانونية - قضايا الأسرة، المدني، الجنائي، وصياغة العقود في الجيزة والقاهرة.">
+  <meta name="keywords" content="محامي في الجيزة, استشارات قانونية, محامي قضايا أسرة, صياغة عقود, مكتب محمود فوزي للمحاماة">
+  <title>مكتب الأستاذ محمود فوزي | للمحاماة والاستشارات القانونية</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #1e293b;
+      --gold: #f59e0b;
+      --gold-hover: #d97706;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    a { text-decoration: none; color: inherit; }
+
+    header { background: rgba(15, 23, 42, 0.95); padding: 16px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #334155; }
+    .logo { font-size: 20px; font-weight: bold; color: var(--gold); }
+    nav a { margin-right: 18px; font-size: 14px; color: var(--muted); transition: 0.2s; }
+    nav a:hover { color: var(--gold); }
+
+    .hero { text-align: center; padding: 60px 20px; background: linear-gradient(180deg, #1e293b 0%, #0b1120 100%); }
+    .hero h1 { font-size: 32px; color: var(--gold); margin-bottom: 12px; }
+    .hero p { max-width: 650px; margin: 0 auto 25px; color: var(--muted); font-size: 16px; }
+    .btn { display: inline-block; padding: 12px 26px; border-radius: 8px; font-weight: bold; cursor: pointer; border: none; font-size: 15px; transition: 0.2s; }
+    .btn-gold { background: var(--gold); color: #0b1120; }
+    .btn-gold:hover { background: var(--gold-hover); }
+    .btn-green { background: var(--green); color: #052e16; }
+
+    section { max-width: 1050px; margin: 45px auto; padding: 0 20px; }
+    h2 { font-size: 24px; color: var(--gold); margin-bottom: 20px; border-right: 4px solid var(--gold); padding-right: 12px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: var(--card); padding: 22px; border-radius: 12px; border: 1px solid #334155; }
+    .card h3 { color: #fff; margin-bottom: 8px; font-size: 18px; }
+    .card p { color: var(--muted); font-size: 14px; }
+
+    .two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px; }
+    label { display: block; margin: 12px 0 5px; font-size: 14px; color: #e2e8f0; }
+    input, select, textarea { width: 100%; padding: 11px; border-radius: 8px; border: 1px solid #334155; background: #0f172a; color: #fff; font-size: 14px; }
+    .result-box { margin-top: 15px; padding: 12px; background: #0f172a; border-radius: 8px; border-right: 3px solid var(--gold); font-size: 14px; display: none; }
+
+    .chat-btn { position: fixed; bottom: 20px; left: 20px; background: var(--gold); color: #0b1120; padding: 14px 20px; border-radius: 50px; font-weight: bold; box-shadow: 0 4px 15px rgba(0,0,0,0.4); cursor: pointer; z-index: 200; border: none; }
+    .chat-box { position: fixed; bottom: 80px; left: 20px; width: 320px; background: var(--card); border: 1px solid var(--gold); border-radius: 12px; display: none; flex-direction: column; overflow: hidden; z-index: 200; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+    .chat-header { background: var(--gold); color: #0b1120; padding: 12px; font-weight: bold; display: flex; justify-content: space-between; }
+    .chat-messages { height: 230px; padding: 12px; overflow-y: auto; font-size: 13px; display: flex; flex-direction: column; gap: 8px; }
+    .msg-bot { background: #0f172a; padding: 8px 12px; border-radius: 8px; align-self: flex-start; max-width: 85%; }
+    .msg-user { background: var(--gold); color: #0b1120; padding: 8px 12px; border-radius: 8px; align-self: flex-end; max-width: 85%; }
+    .chat-options { padding: 8px; border-top: 1px solid #334155; display: flex; flex-wrap: wrap; gap: 5px; }
+    .chat-options button { background: #334155; color: #fff; border: none; padding: 5px 9px; border-radius: 6px; font-size: 12px; cursor: pointer; }
+    .chat-options button:hover { background: var(--gold); color: #000; }
+
+    footer { text-align: center; padding: 25px; border-top: 1px solid #334155; color: var(--muted); font-size: 13px; margin-top: 50px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">⚖️ مكتب أ. محمود فوزي</div>
+    <nav>
+      <a href="#services">التخصصات</a>
+      <a href="#articles">مقالات قانونية</a>
+      <a href="#tools">حاسبة وحجز</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>مكتب الأستاذ محمود فوزي للمحاماة والاستشارات القانونية</h1>
+    <p>خبرة قانونية متكاملة لحماية حقوقك وصياغة عقودك بأمان. استشارات فورية ومتابعة دقيقة لكافة القضايا أمام جميع المحاكم.</p>
+    <a href="#tools" class="btn btn-gold">احجز استشارتك الآن</a>
+  </div>
+
+  <section id="services">
+    <h2>مجالات التخصص القانوني</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>قضايا الأسرة والأحوال الشخصية</h3>
+        <p>دعاوى النفقة، الطلاق والخلع، الحضانة، الرؤية، وإثبات النسب بأسرع الإجراءات القانونية.</p>
+      </div>
+      <div class="card">
+        <h3>صياغة ومراجعة العقود</h3>
+        <p>صياغة عقود البيع، الإيجار، الشراكة، وتأسيس الشركات لضمان حقوقك وتجنب النزاعات المستقبلية.</p>
+      </div>
+      <div class="card">
+        <h3>القضايا المدنية والتعويضات</h3>
+        <p>نزاعات الملكية، صحة التوقيع، التسجيل العقاري، والمطالبة بالتعويضات المدنية.</p>
+      </div>
+      <div class="card">
+        <h3>القضايا الجنائية والجنح</h3>
+        <p>الدفاع في قضايا الشيكات، إيصالات الأمانة، والنصب، ومتابعة التحقيقات أمام النيابة العامة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <h2>دليلك القانوني (أسئلة يبحث عنها الجميع)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>الأوراق المطلوبة لرفع دعوى صحة توقيع</h3>
+        <p>تحتاج إلى أصل العقد المراد إثبات توقيعه، صورة بطاقة الرقم القومي، وتوكيل رسمي عام قضايا للمحامي. تواصل معنا لإنهاء الإجراءات.</p>
+      </div>
+      <div class="card">
+        <h3>أهم 3 بنود تحميك قبل توقيع عقد إيجار</h3>
+        <p>تحديد مدة العقد بدقة، الشرط الفاسخ الصريح عند التأخر في السداد، وتحديد قيمة الزيادة السنوية بوضوح لتجنب أي نزاع قضائي.</p>
+      </div>
+      <div class="card">
+        <h3>إجراءات استخراج إعلام الوراثة</h3>
+        <p>يتطلب تقديم طلب لرئيس محكمة الأسرة مرفقاً به شهادة الوفاة، وبطاقة مقدم الطلب، وإعلان الورثة بالجلسة.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <h2>أدوات تفاعلية وحجز استشارة</h2>
+    <div class="two-col">
+      <div class="card">
+        <h3>حاسبة تقدير رسوم التسجيل وصياغة العقود</h3>
+        <p>اعرف التكلفة التقديرية المبدئية قبل بدء الإجراءات:</p>
+        <label>نوع الخدمة</label>
+        <select id="calcType">
+          <option value="contract">صياغة ومراجعة عقد بيع / شراكة</option>
+          <option value="signature">دعوى صحة توقيع</option>
+          <option value="consult">استشارة قانونية ومراجعة مستندات</option>
+        </select>
+        <label>قيمة العقد أو المعاملة (بالجنيه المصري)</label>
+        <input type="number" id="contractValue" placeholder="مثال: 200000">
+        <button class="btn btn-gold" style="width:100%; margin-top:15px;" onclick="calculateEstimate()">احسب التقدير المبدئي</button>
+        <div id="calcResult" class="result-box"></div>
+      </div>
+
+      <div class="card">
+        <h3>احجز موعداً أو أرسل تفاصيل قضيتك</h3>
+        <label>الاسم بالكامل</label>
+        <input type="text" id="clientName" placeholder="اكتب اسمك">
+        <label>رقم الهاتف</label>
+        <input type="tel" id="clientPhone" placeholder="01xxxxxxxxx">
+        <label>نوع القضية</label>
+        <select id="caseType">
+          <option value="قضايا أسرة">قضايا أسرة وأحوال شخصية</option>
+          <option value="صياغة عقود">صياغة ومراجعة عقود</option>
+          <option value="مدني وصحة توقيع">مدني وصحة توقيع</option>
+          <option value="جنائي وشيكات">جنائي وشيكات</option>
+        </select>
+        <label>ملخص المشكلة</label>
+        <textarea id="caseDetails" rows="2" placeholder="اكتب نبذة مختصرة..."></textarea>
+        <button class="btn btn-green" style="width:100%; margin-top:15px;" onclick="sendWhatsApp()">إرسال الطلب على واتساب المكتب</button>
+      </div>
+    </div>
+  </section>
+
+  <button class="chat-btn" onclick="toggleChat()">💬 اسأل المساعد القانوني</button>
+  <div class="chat-box" id="chatBox">
+    <div class="chat-header">
+      <span>المساعد الآلي لمكتب أ. محمود فوزي</span>
+      <span style="cursor:pointer;" onclick="toggleChat()">✖</span>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="msg-bot">أهلاً بك في مكتب الأستاذ محمود فوزي! اختر سؤالك من الأسفل أو احجز استشارة مباشرة:</div>
+    </div>
+    <div class="chat-options">
+      <button onclick="botReply('location')">عنوان المكتب والمواعيد</button>
+      <button onclick="botReply('docs')">الأوراق المطلوبة للتوكيل</button>
+      <button onclick="botReply('fees')">نظام الاستشارات</button>
+      <button onclick="botReply('book')">حجز موعد الآن</button>
+    </div>
+  </div>
+
+  <footer>
+    جميع الحقوق محفوظة © 2026 مكتب الأستاذ محمود فوزي للمحاماة والاستشارات القانونية
+  </footer>
+
+  <script>
+    const OFFICE_WHATSAPP = "201008687721";
+
+    function calculateEstimate() {
+      const type = document.getElementById("calcType").value;
+      const val = parseFloat(document.getElementById("contractValue").value) || 0;
+      const resBox = document.getElementById("calcResult");
+      let msg = "";
+
+      if (type === "contract") {
+        msg = "صياغة العقد تضمن حماية كاملة لبنودك. تواصل معنا لتحديد الأتعاب الدقيقة حسب بنود العقد.";
+      } else if (type === "signature") {
+        msg = "رسوم المحكمة الرسمية في دعوى صحة التوقيع ثابتة وبسيطة ولا ترتبط بقيمة العقد، وتستغرق عادة من شهرين إلى 3 أشهر.";
+      } else {
+        msg = "يمكنك حجز استشارة مكتبية أو هاتفية لمراجعة كافة مستنداتك قبل اتخاذ أي خطوة.";
+      }
+      resBox.style.display = "block";
+      resBox.innerHTML = `<strong>النتيجة التقديرية:</strong> ${msg}`;
+    }
+
+    function sendWhatsApp() {
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const type = document.getElementById("caseType").value;
+      const details = document.getElementById("caseDetails").value.trim();
+
+      if (!name || !phone) {
+        alert("من فضلك أدخل الاسم ورقم الهاتف للتواصل.");
+        return;
+      }
+
+      const text = `السلام عليكم، طلب استشارة من الموقع الإلكتروني:%0A` +
+                   `👤 الاسم: ${name}%0A` +
+                   `📱 الهاتف: ${phone}%0A` +
+                   `⚖️ التخصص: ${type}%0A` +
+                   `📝 التفاصيل: ${details || "غير محدد"}`;
+
+      window.open(`https://wa.me/${OFFICE_WHATSAPP}?text=${text}`, "_blank");
+    }
+
+    function toggleChat() {
+      const box = document.getElementById("chatBox");
+      box.style.display = box.style.display === "flex" ? "none" : "flex";
+    }
+
+    function botReply(topic) {
+      const chat = document.getElementById("chatMessages");
+      let userText = "", replyText = "";
+
+      if (topic === "location") {
+        userText = "عنوان المكتب والمواعيد";
+        replyText = "المكتب في الجيزة - منشأة القناطر. مواعيد العمل متاحة 24 ساعة.";
+      } else if (topic === "docs") {
+        userText = "الأوراق المطلوبة للتوكيل";
+        replyText = "بطاقة الرقم القومي سارية فقط، ويتم عمل التوكيل في أي مكتب شهر عقاري باسم الأستاذ محمود فوزي.";
+      } else if (topic === "fees") {
+        userText = "نظام الاستشارات";
+        replyText = "تتوفر استشارة حضورية في المكتب أو أونلاين، ويتم خصم قيمة الاستشارة من أتعاب القضية عند التعاقد.";
+      } else if (topic === "book") {
+        userText = "حجز موعد الآن";
+        replyText = "ممتاز! املأ نموذج الحجز في الصفحة وسيتم تحويلك لواتساب المكتب فوراً.";
+        document.getElementById("tools").scrollIntoView({ behavior: "smooth" });
+      }
+
+      chat.innerHTML += `<div class="msg-user">${userText}</div>`;
+      chat.innerHTML += `<div class="msg-bot">${replyText}</div>`;
+      chat.scrollTop = chat.scrollHeight;
+    }
+  </script>
+</body>
+</html>
